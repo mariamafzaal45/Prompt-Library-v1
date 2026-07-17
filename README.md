@@ -1,12 +1,12 @@
 # Prompt Library v1
 
-## 📌 Objective
+## Objective
 This project demonstrates how to build a reusable prompt library using a structured prompt template. The goal is to generate consistent Instagram captions by changing only the topic while keeping the rest of the prompt the same.
 
-## 📝 Use Case
+##  Use Case
 Social Media Captions (Instagram)
 
-## 🧩 Prompt Template Structure
+## Prompt Template Structure
 
 - **Role:** Expert Social Media Content Creator
 - **Context:** Creating an Instagram post about a selected topic
@@ -20,7 +20,7 @@ Social Media Captions (Instagram)
   - Friendly tone
   - Include emojis
 
-## 📂 Topics Covered
+##  Topics Covered
 
 1. Graduation
 2. New Job Announcement
@@ -28,11 +28,11 @@ Social Media Captions (Instagram)
 4. Fitness Milestone
 5. Small Business Product Launch
 
-## 📊 Outcome
+##  Outcome
 
 The same reusable prompt template successfully generated five different Instagram captions by changing only the topic. This demonstrates how prompt templates improve consistency, save time, and simplify prompt engineering.
 
-## 📄 Files
+##  Files
 
 - PROMPT LIBRARY v1 Use Case Social Media Captions (Instagram).pdf
 
